@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="track.css">
+</head>
+<body>
+    <div id="outer1">
+    <form id="form">
+        <label for="amount">Amount</label>
+        <input id="amount" type="number" name="amount" placeholder="enter the amount" required>
+       
+        <label for="type">Type</label>
+        <select id="type" name="type" required>
+            <option value="">Select</option>
+            <option value="expense">Expense</option>
+            <option value="income">Income</option>
+        </select>
+       
+        <label for="cat">Category</label>
+        <select id="cat" name="category" required>
+            <option value="">Select</option>
+            <option value="food">Food</option>
+            <option value="rent">Rent</option>
+            <option value="transport">Transport</option>
+            <option value="others">Others</option>
+        </select>
+        
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+        
+        <button type="submit" id="submit">Submit</button>
+    </form>
+    </div>
+
+
+    <div id="outer2">
+        <h1 id="h1">Finance Tracker</h1>
+        <h3 id="h3">January</h3>
+        <div id="outer3">
+         <div class="box" id="net">
+            <p>Net Balance</p>
+            <div id="nb"></div>
+         </div>
+         <div  class="box" id="inc">
+            <p>Total Income</p>
+            <div id="ti"></div>
+         </div>
+         <div  class="box" id="exp">
+            <p>Total Expense</p>
+            <div id="te"></div>
+         </div>
+        </div>
+
+        <div id="chart-box">
+        <canvas id="chart"></canvas>
+        </div>
+
+        <h2 id="h2">Transactions</h2>
+        <table id="table">
+            <thead>
+                <tr>
+                <th>Amount</th>
+                <th>Type</th>
+                <th>Category</th>
+                <th>Date</th>
+            </tr>
+            </thead>
+            <tbody id="tbody">
+
+            </tbody>
+        </table>
+        <button id="btn">Close</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="track.js"></script>
+</body>
+</html>
